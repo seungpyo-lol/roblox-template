@@ -1,0 +1,10 @@
+[package]
+name = "jsdotlua/react-otter"
+version = "1.2.1"
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+authors = ["Roblox"]
+
+[dependencies]
+otter = "jsdotlua/otter@1.2.1"
+react = "jsdotlua/react@17.1.0"

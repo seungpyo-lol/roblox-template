@@ -1,0 +1,6 @@
+{
+  "name": "luau-task",
+  "tree": {
+    "$path": "src"
+  }
+}
